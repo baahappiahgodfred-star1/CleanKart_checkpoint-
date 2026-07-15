@@ -64,4 +64,6 @@ Used to notify users about price drops.
 - Node.js
 
 ---
+## Author
 
+**Godfred Appiah Baah**
